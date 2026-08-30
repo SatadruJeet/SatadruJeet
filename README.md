@@ -1,5 +1,22 @@
-# 💫 About Me:
-Hello! I am Satadru Barua Jeet <br>🔭 I'm currently working on web applications using PHP, JavaScript, and MVC architecture — building practical systems like hotel management and hospital management platforms.<br>👯 I'm looking to collaborate on open-source web projects, API integrations, and software engineering initiatives, especially those involving system design or full-stack development.<br>🤝 I'm looking for help with advancing my understanding of Explainable AI (XAI) and best practices for evaluating AI-generated code in research contexts.<br>🌱 I'm currently learning Explainable AI (XAI), deeper system design principles, and modern software engineering patterns to strengthen my CS foundation.<br>💬 Ask me about PHP & JavaScript development, SQL databases, AJAX, REST APIs, MVC architecture, GitHub workflows, and UML/use case diagram design.<br>⚡ Fun fact — I've designed system analysis diagrams for an ATM, a hotel, a hospital, and a mail-order company before writing a single line of code for any of them!
+About Me
+
+I am Satadru Barua Jeet, a Computer Science and Engineering student specializing in advanced application development with the .NET framework, software architecture and design patterns, and software requirements engineering, with a supporting focus in machine learning and data science.
+
+Core Expertise
+
+My primary coursework centers on building well architected, requirements driven software systems. I have applied three tier architecture and database design principles in .NET while developing a system for an NGO focused on food redistribution, covering the full workflow from restaurant collection requests to delivery tracking. In software architecture, I have worked with creational design patterns in applied business scenarios, including a Factory Method recommendation for a fintech use case supported by UML diagrams and IEEE formatted documentation, and case work on IoT enabled systems using fog computing, event driven design, and service oriented architecture. My requirements engineering work includes preparing a full Software Requirements Specification for CampusMate, a university platform combining lost and found and peer assistance modules, along with group project proposals such as CampusEase, a queue management system for administrative services.
+
+Applied Research
+
+Alongside coursework, I have hands on research experience in Explainable AI and software quality evaluation. This includes a study on automated God Class detection using Logistic Regression, Support Vector Machines, Random Forest, and a Stacking Ensemble classifier with SMOTE for class imbalance, and a faculty supervised paper on an Explainable AI framework for evaluating the trustworthiness of AI generated code, prepared in IEEE format.
+
+Technical Skills
+
+.NET, PHP, JavaScript, MVC architecture, SQL, APIs, UML and system design documentation, Git and GitHub workflows, machine learning classification methods, and Jira based project management.
+
+Currently Seeking
+
+I am looking for an internship where I can contribute to real world software architecture and development work, and continue building toward research and industry practice at the intersection of software engineering and explainable AI.
 
 
 ## 🌐 Socials:
