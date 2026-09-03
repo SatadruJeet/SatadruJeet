@@ -1,22 +1,26 @@
-About Me
+# About Me
 
-I am Satadru Barua Jeet, a Computer Science and Engineering student specializing in advanced application development with the .NET framework, software architecture and design patterns, and software requirements engineering, with a supporting focus in machine learning and data science.
+I’m **Satadru Barua Jeet**, a Computer Science & Engineering student focused on **.NET development, software architecture, design patterns, and requirements engineering**, with additional interests in **Machine Learning and Explainable AI**.
 
-Core Expertise
+### What I Do
 
-My primary coursework centers on building well architected, requirements driven software systems. I have applied three tier architecture and database design principles in .NET while developing a system for an NGO focused on food redistribution, covering the full workflow from restaurant collection requests to delivery tracking. In software architecture, I have worked with creational design patterns in applied business scenarios, including a Factory Method recommendation for a fintech use case supported by UML diagrams and IEEE formatted documentation, and case work on IoT enabled systems using fog computing, event driven design, and service oriented architecture. My requirements engineering work includes preparing a full Software Requirements Specification for CampusMate, a university platform combining lost and found and peer assistance modules, along with group project proposals such as CampusEase, a queue management system for administrative services.
+* Build **well-architected, requirements-driven software** using .NET, MVC, SQL, and APIs.
+* Apply **software architecture, design patterns, UML, and system design** to real-world business and IoT scenarios.
+* Develop **SRS and requirements documentation** following IEEE standards.
+* Work with **Machine Learning and Explainable AI**, including classification models and software quality evaluation.
 
-Applied Research
+### Research & Projects
 
-Alongside coursework, I have hands on research experience in Explainable AI and software quality evaluation. This includes a study on automated God Class detection using Logistic Regression, Support Vector Machines, Random Forest, and a Stacking Ensemble classifier with SMOTE for class imbalance, and a faculty supervised paper on an Explainable AI framework for evaluating the trustworthiness of AI generated code, prepared in IEEE format.
+My experience includes **God Class detection using ML**, an **Explainable AI framework for evaluating AI-generated code**, NGO food redistribution software, CampusMate, and IoT-based smart waste management systems using **Fog Computing and Event-Driven Architecture**.
 
-Technical Skills
+### Technical Skills
 
-.NET, PHP, JavaScript, MVC architecture, SQL, APIs, UML and system design documentation, Git and GitHub workflows, machine learning classification methods, and Jira based project management.
+**.NET • PHP • JavaScript • SQL • MVC • APIs • UML • Software Architecture • Machine Learning • Git/GitHub • Jira**
 
-Currently Seeking
+### Currently Seeking
 
-I am looking for an internship where I can contribute to real world software architecture and development work, and continue building toward research and industry practice at the intersection of software engineering and explainable AI.
+Looking for an **internship in software development, architecture, or AI research** where I can turn my academic experience into real-world impact and grow at the intersection of **Software Engineering & Explainable AI**.
+
 
 
 ## 🌐 Socials:
